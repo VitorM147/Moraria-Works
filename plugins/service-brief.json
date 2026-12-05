@@ -1,0 +1,9 @@
+{
+  "id":"service-brief","versao":"1.0.0","responsavel":"Forge","dependencias":[],
+  "permissoes":["ler_brief","escrever_texto_interno"],"eventos":["construir"],
+  "ferramentas":["modelo_de_proposta"],"custo_brl":0,
+  "limites":"Somente texto interno; revisão humana antes de distribuição.",
+  "instalacao":"plugins.py install plugins/service-brief.json","remocao":"plugins.py disable service-brief",
+  "seguranca":"Interpolação literal de campos autorizados; sem execução de código.",
+  "modelo":"# Piloto de serviço\n\nComprador: {comprador}\n\nProblema a investigar: {hipotese}\n\nTeste de aceite: {teste}\n\nPreço proposto: R$ {preco_proposto_brl}.\n\nEscopo, amostra e prazo sujeitos à confirmação do comprador."
+}

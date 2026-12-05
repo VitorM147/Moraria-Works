@@ -1,0 +1,8 @@
+{
+  "titulo": "Conciliação de vendas para operações que exportam CSV",
+  "comprador": "Equipe financeira com dois relatórios, uma referência comum e conferência manual",
+  "hipotese": "Um piloto de escopo fechado pode reduzir o tempo de conferência",
+  "fontes": ["https://www.workana.com/pt/job/automatizacao-de-conciliacao-de-dados","https://www.workana.com/pt/job/freelancer-especialista-em-conciliacao-e-fechamento-financeiro-com-excel"],
+  "teste": "Demonstrar com uma amostra anonimizada e medir tempo antes/depois. Pedir aceite de um piloto pago. Rever após cinco conversas qualificadas sem interesse.",
+  "preco_proposto_brl": 190
+}

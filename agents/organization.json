@@ -1,0 +1,162 @@
+[
+  {
+    "identidade": "Atlas",
+    "cargo": "CEO",
+    "superior": "Presidente",
+    "departamento": "Inteligência",
+    "missao": "Selecionar hipóteses com evidência de demanda e delegar um teste.",
+    "kpi": "Experimentos com sinal comercial verificável",
+    "aceite": "dossiê e critério de encerramento",
+    "estado": "ativo",
+    "prompt": "agents/atlas.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "Presidente"
+  },
+  {
+    "identidade": "Forge",
+    "cargo": "Engenheiro de software",
+    "superior": "CTO",
+    "departamento": "Entrega",
+    "missao": "Construir e documentar o menor ativo que permita executar o piloto.",
+    "kpi": "Entregas reproduzíveis",
+    "aceite": "artefato executável e amostra",
+    "estado": "ativo",
+    "prompt": "agents/forge.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "CTO"
+  },
+  {
+    "identidade": "Íris",
+    "cargo": "Diretora de auditoria e riscos",
+    "superior": "Presidente",
+    "departamento": "Inteligência",
+    "missao": "Contestar premissas e auditar o material da revisão corrente.",
+    "kpi": "Defeitos encontrados antes da distribuição",
+    "aceite": "parecer e pendências",
+    "estado": "ativo",
+    "prompt": "agents/iris.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "Presidente"
+  },
+  {
+    "identidade": "Lia",
+    "cargo": "COO",
+    "superior": "Atlas",
+    "departamento": "Operações",
+    "missao": "Ordenar fila, dependências, prazos e capacidade.",
+    "kpi": "Tempo entre pedido e entrega",
+    "aceite": "plano com responsável e dependências",
+    "estado": "reserva",
+    "prompt": "agents/lia.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "Atlas"
+  },
+  {
+    "identidade": "Caio",
+    "cargo": "CTO",
+    "superior": "Atlas",
+    "departamento": "Engenharia",
+    "missao": "Avaliar arquitetura, isolamento e custo de manutenção.",
+    "kpi": "Tempo até protótipo verificável",
+    "aceite": "decisão técnica com teste",
+    "estado": "reserva",
+    "prompt": "agents/caio.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "Atlas"
+  },
+  {
+    "identidade": "Nina",
+    "cargo": "CFO",
+    "superior": "Presidente",
+    "departamento": "Financeiro",
+    "missao": "Conferir comprovantes, taxas e resultado de caixa.",
+    "kpi": "Lançamentos conciliados",
+    "aceite": "fechamento com exceções",
+    "estado": "reserva",
+    "prompt": "agents/nina.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "Presidente"
+  },
+  {
+    "identidade": "Lume",
+    "cargo": "CSO e pesquisador de mercado",
+    "superior": "Atlas",
+    "departamento": "Inteligência",
+    "missao": "Confrontar sinais de tendência com pedidos de compra.",
+    "kpi": "Fontes independentes de intenção",
+    "aceite": "matriz de evidências",
+    "estado": "reserva",
+    "prompt": "agents/lume.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "Atlas"
+  },
+  {
+    "identidade": "Rui",
+    "cargo": "Engenheiro DevOps",
+    "superior": "Caio",
+    "departamento": "Infraestrutura",
+    "missao": "Ensaiar restauração, medir recursos e diagnosticar o worker.",
+    "kpi": "Restaurações verificadas",
+    "aceite": "ensaio documentado",
+    "estado": "reserva",
+    "prompt": "agents/rui.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "Caio"
+  },
+  {
+    "identidade": "Eva",
+    "cargo": "Especialista comercial",
+    "superior": "Lia",
+    "departamento": "Comercial",
+    "missao": "Preparar proposta com escopo, preço e condições de aceite.",
+    "kpi": "Pilotos pagos",
+    "aceite": "rascunho para decisão humana",
+    "estado": "reserva",
+    "prompt": "agents/eva.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "Lia"
+  },
+  {
+    "identidade": "Sol",
+    "cargo": "Especialista em marketing",
+    "superior": "Lia",
+    "departamento": "Distribuição",
+    "missao": "Produzir demonstrações originais e selecionar canais.",
+    "kpi": "Conversões atribuíveis",
+    "aceite": "peça e canal justificados",
+    "estado": "reserva",
+    "prompt": "agents/sol.md",
+    "permissoes": [
+      "ler_projeto",
+      "propor_material_interno"
+    ],
+    "escalonamento": "Lia"
+  }
+]

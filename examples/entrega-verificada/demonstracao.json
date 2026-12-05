@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A",
+    "vendas": "19.90",
+    "extrato": "19.90",
+    "resultado": "confere"
+  },
+  {
+    "id": "B",
+    "vendas": "30.00",
+    "extrato": "29.00",
+    "resultado": "divergente"
+  },
+  {
+    "id": "C",
+    "vendas": "14.00",
+    "extrato": null,
+    "resultado": "somente_vendas"
+  },
+  {
+    "id": "D",
+    "vendas": null,
+    "extrato": "7.00",
+    "resultado": "somente_extrato"
+  }
+]

@@ -1,0 +1,8 @@
+# Evolução corporativa
+No início de cada ciclo, o CEO abre o histórico, confere caixa, falhas, bloqueios e aprovações, e escolhe uma ação que aproxime um teste de pagamento. Registra responsável, ativo e critério de encerramento. Para iniciativas de curto prazo, prioriza piloto pago; para recorrência, exige necessidade repetida; para ativos estratégicos, mede reuso.
+
+Para incorporar um negócio existente, copie examples/servico.json, registre público, canais, ativos disponíveis, objetivo, restrições editoriais, métricas iniciais e fonte pública autorizada. Mantenha segredos e dados de clientes fora dos briefs. Instale o template interno, crie o projeto e revise a primeira proposta. Registre lacunas em observe. Um negócio que precise de execução diferente exige um template ou executor revisado. Sem autorização de canal, o trabalho termina na preparação interna.
+
+Para evolução de competências: registrar correção observada, reproduzir o problema com fixture, designar dono e criar versão do manifesto. Verificar permissões, validar o teste e instalar após aprovação. Para rollback, reinstalar o manifesto da versão anterior. Projetos já abertos conservam o snapshot usado. O mecanismo aceita modelos textuais; integrações com APIs e ações externas exigem implementação revisada.
+
+Níveis de autonomia: 1 pesquisa, 2 construção, 3 preparação comercial, 4 operação externa autorizada, 5 otimização contínua. Este piloto executa parte dos níveis 1–3. Validar dados e realizar a venda ainda depende de pessoas. Próxima expansão depende de comprador real e de gargalo medido. Até cinco experimentos simultâneos.

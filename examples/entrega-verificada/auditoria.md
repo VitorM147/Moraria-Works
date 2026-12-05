@@ -1,0 +1,1 @@
+Quatro casos conferidos em dados sintéticos. Oferta e script disponíveis. Pagamento, autorização de publicação e redução de tempo ainda dependem de evidência.

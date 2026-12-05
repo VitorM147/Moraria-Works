@@ -1,0 +1,8 @@
+# Segurança operacional
+O operador local controla a conta de sistema e a pasta do projeto. Use diretório privado, disco criptografado e backup protegido. O banco e os pareceres podem conter conteúdo comercial. O histórico de auditoria pode ser alterado por quem possui acesso de escrita ao arquivo. Empresas independentes devem operar em bancos e contas de sistema distintos.
+
+O painel escuta exclusivamente em loopback, valida Host e exige token de sessão no POST, versão dos materiais e justificativa. HTML de entradas externas é escapado. A aplicação destina-se a uma máquina pessoal de usuário único; não publique a porta nem use proxy remoto. Credenciais não são necessárias e não devem aparecer em briefings ou fontes.
+
+Verde: classificar evidências e construir materiais internos. Amarelo: importar pareceres ou testar novo template revisado. Vermelho: lançamento, comunicação externa, publicação, investimento, ação destrutiva ou financeira. O pacote não tem credenciais nem executores dessas ações. Aprovar um pacote registra liberação interna da versão; canal, destinatário, prazo e eventual gasto requerem decisão própria do proprietário.
+
+A extensão declarativa aceita somente campos pré-definidos e zero dependências. Scripts, hooks e texto de terceiros ficam fora do processo de execução. Ajustes de políticas e de permissões exigem edição humana versionada. Na fila manual, envie somente dados autorizados para o provedor. Para Ollama, configure OLLAMA_NO_CLOUD=1 no servidor, use modelo instalado localmente e restrinja a porta ao loopback. Nunca importe um modelo de origem desconhecida.

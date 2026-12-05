@@ -1,0 +1,7 @@
+{
+  "titulo":"Onboarding de uma operação de serviços",
+  "comprador":"Preencher com público e canal já utilizados pelo negócio",
+  "hipotese":"Descrever um gargalo e o histórico de tentativas",
+  "teste":"Registrar ativo de entrada, métrica de base, objetivo, prazo e critério de abandono",
+  "preco_proposto_brl":100,"fontes":["https://example.org/substituir-pela-evidencia"],"plugin":"service-brief"
+}
